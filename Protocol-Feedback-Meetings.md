@@ -10,6 +10,11 @@ Meetings:
 
 ## 16.10.19
 ### Questions:
+Content:</br>
+- [ ] Multi-Thread to support multiple users in parallel
+
+Technology-Stack:</br>
+
 ### Notes:
 
 ## 23.10.19
