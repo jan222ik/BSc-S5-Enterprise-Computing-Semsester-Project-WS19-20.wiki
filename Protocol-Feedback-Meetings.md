@@ -17,8 +17,6 @@ Technology-Stack:</br>
 
 Submission Specific:
 - [ ] Scope of Tests for Backend
-- [ ] Specific branch for submission after completion necessary?
-- [ ] Is a submission final or does version at end of project count
 
 ### Notes:
 
