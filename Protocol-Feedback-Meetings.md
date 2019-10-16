@@ -11,8 +11,8 @@ Meetings:
 ## 16.10.19
 ### Questions:
 Content:</br>
-- [x] Multi-Thread to support multiple users in parallel
-es muss Multi User fähig sein, d.h. spätestens bei der Bezahlung muss ein Problem angezeigt werden, wenn zwei Personen die gleichen Karten auswählen. Man könnte natürlich auch jederzeit updaten, aber ist mühsam und nicht gefordert. Nach Bezahlung muss einfach die DB noch konsistent sein. 
+- [x] Multi-Thread to support multiple users in parallel?
+Es muss Multi User fähig sein, d.h. spätestens bei der Bezahlung muss ein Problem angezeigt werden, wenn zwei Personen die gleichen Karten auswählen. Man könnte natürlich auch jederzeit updaten, aber ist mühsam und nicht gefordert. Nach Bezahlung muss einfach die DB noch konsistent sein. 
 - [x] Verwendung von Kotlin erlaubt? 
 ja fürs Frontend und für die Datenbank
 - [x] Wer sind externe Dienstleister? 
@@ -38,8 +38,13 @@ Möglichst viele User Stories zum ersten Sprint bereit haben, damit wir dann ein
 - Überlegen ob wir Scrum Master wollen. Wollen wir Pair Programming?
 - Ideenaustausch, was im Praktikum gemacht wurde und sinnvoll war
 
-Bezahlung:
+Grundsätzlich Wichtiges:
+- Bezahlung:
 es ist bezahlt wenn er auf senden drückt
+- Suchfunktion:
+Pageination ist für unser Projekt nicht nötig. Selber einen Vorschlag machen wie die Suchfunktion funktionieren soll und dann vorstellen. Z.B. "Was gibt es an Silvester für klassische Konzerte?". Teilstrings sind immer sinnvoll. Datepicker wäre auch praktisch.  
+- Wichtig: Möglichst einfaches Daten- und Domänenmodell erstellen. 
+- Authentisieren müssen sich nur die Mitarbeiter der Firma, die die Kunden betreuen. Die Kunden selber müssen sich nie authentisieren. 
 
 
 ## 23.10.19
