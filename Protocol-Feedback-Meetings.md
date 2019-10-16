@@ -12,6 +12,11 @@ Meetings:
 ### Questions:
 Content:</br>
 - [ ] Multi-Thread to support multiple users in parallel
+- [ ] Verwendung von Kotlin erlaubt?
+- [ ] Wer sind externe Dienstleister? Vorverkaufsstellen?
+- [ ] Dokumentationssprache Englisch ok?
+- [ ] Informationsangebot auf Messaging-Clients: Lösung mit verteilter Umgebung für Publisher und Subscriber nicht implementieren?
+- [ ] Genaue Sitzplatzwahl möglich oder nur Sitzplatzkategorie?
 
 Technology-Stack:</br>
 
