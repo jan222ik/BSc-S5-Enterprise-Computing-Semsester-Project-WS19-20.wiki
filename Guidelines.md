@@ -6,6 +6,6 @@ Documentation Language:
 - Submission: `German/English TBD!`
 
 SCRUM:
-- Story Points: 1 story is ~ 4 hours
+- Story Points: 1 story point is equivalent to roughly 4 hours
 
 
