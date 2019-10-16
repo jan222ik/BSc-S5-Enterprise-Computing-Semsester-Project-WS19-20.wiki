@@ -24,6 +24,13 @@ Submission Specific:
 - [ ] Scope of Tests for Backend
 
 ### Notes:
+Für nächste Woche:
+- User Stories ausformulieren -> nicht zu technisch, sondern zeigen was "Angestellte" danach mit dem System machen können. 
+Auftraggeber fragen welche User Stories für ihn relevant sind (zB. Buchung löschen).
+Möglichst viele User Stories zum ersten Sprint bereit haben, damit wir dann eine größere Auswahl haben. 
+- Überlegen, welche Technologien wir verwenden wollen bzw. wie wir alles umsetzen möchten.
+- Mockups, Skizzen, Fotos etc. dem Auftraggeber zeigen
+
 
 ## 23.10.19
 ### Questions:
