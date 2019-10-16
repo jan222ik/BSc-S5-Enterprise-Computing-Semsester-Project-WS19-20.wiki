@@ -11,12 +11,17 @@ Meetings:
 ## 16.10.19
 ### Questions:
 Content:</br>
-- [ ] Multi-Thread to support multiple users in parallel
-- [ ] Verwendung von Kotlin erlaubt?
-- [ ] Wer sind externe Dienstleister? Vorverkaufsstellen?
-- [ ] Dokumentationssprache Englisch ok?
-- [ ] Informationsangebot auf Messaging-Clients: Lösung mit verteilter Umgebung für Publisher und Subscriber nicht implementieren?
-- [ ] Genaue Sitzplatzwahl möglich oder nur Sitzplatzkategorie?
+- [x] Multi-Thread to support multiple users in parallel
+es muss Multi User fähig sein, d.h. spätestens bei der Bezahlung muss ein Problem angezeigt werden, wenn zwei Personen die gleichen Karten auswählen. Man könnte natürlich auch jederzeit updaten, aber ist mühsam und nicht gefordert. Nach Bezahlung muss einfach die DB noch konsistent sein. 
+- [x] Verwendung von Kotlin erlaubt? 
+ja fürs Frontend und für die Datenbank
+- [x] Wer sind externe Dienstleister? 
+die die nachher den Webservice nutzen - kann erst mal vernachlässigt werden
+- [x] Dokumentationssprache Englisch ok? ja
+- [x] Informationsangebot auf Messaging-Clients: Lösung mit verteilter Umgebung für Publisher und Subscriber nicht implementieren?
+Soll implementiert werden, genauere Infos folgen aber noch. 
+- [x] Genaue Sitzplatzwahl möglich oder nur Sitzplatzkategorie? 
+Beides. Kommt auf Veranstaltung drauf an. Checkboxen zur Sitzplatzauswahl wären praktisch. Es soll auch sowas wie ein Warenkorb existieren, in welchem mehrere Karten mit unterschiedlichen Sitzplatzkategorien drin sein können. 
 
 Technology-Stack:</br>
 
@@ -25,11 +30,16 @@ Submission Specific:
 
 ### Notes:
 Für nächste Woche:
-- User Stories ausformulieren -> nicht zu technisch, sondern zeigen was "Angestellte" danach mit dem System machen können. 
+- User Stories ausformulieren (Suchen, Buchen, Reservieren u.ä.) -> nicht zu technisch, sondern zeigen was "Angestellte" danach mit dem System machen können. 
 Auftraggeber fragen welche User Stories für ihn relevant sind (zB. Buchung löschen).
 Möglichst viele User Stories zum ersten Sprint bereit haben, damit wir dann eine größere Auswahl haben. 
 - Überlegen, welche Technologien wir verwenden wollen bzw. wie wir alles umsetzen möchten.
 - Mockups, Skizzen, Fotos etc. dem Auftraggeber zeigen
+- Überlegen ob wir Scrum Master wollen. Wollen wir Pair Programming?
+- Ideenaustausch, was im Praktikum gemacht wurde und sinnvoll war
+
+Bezahlung:
+es ist bezahlt wenn er auf senden drückt
 
 
 ## 23.10.19
