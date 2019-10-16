@@ -46,6 +46,9 @@ Pageination ist für unser Projekt nicht nötig. Selber einen Vorschlag machen w
 - Wichtig: Möglichst einfaches Daten- und Domänenmodell erstellen. 
 - Authentisieren müssen sich nur die Mitarbeiter der Firma, die die Kunden betreuen. Die Kunden selber müssen sich nie authentisieren. 
 - Testdaten: können wir prinzipiell online suchen aber müssen nicht zu viele sein, 3-4 Veranstaltungsorte und 20 Kunden reicht.  
+- Back End Tests mit Clients ausführen: von wo bekommen wir Clients? (Janik?)
+- Junittests dokumentieren
+
 
 
 ## 23.10.19
