@@ -42,9 +42,10 @@ Grundsätzlich Wichtiges:
 - Bezahlung:
 es ist bezahlt wenn er auf senden drückt
 - Suchfunktion:
-Pageination ist für unser Projekt nicht nötig. Selber einen Vorschlag machen wie die Suchfunktion funktionieren soll und dann vorstellen. Z.B. "Was gibt es an Silvester für klassische Konzerte?". Teilstrings sind immer sinnvoll. Datepicker wäre auch praktisch.  
+Pageination ist für unser Projekt nicht nötig. Selber einen Vorschlag machen wie die Suchfunktion funktionieren soll und dann vorstellen. Z.B. "Was gibt es an Silvester für klassische Konzerte?". Teilstrings sind immer sinnvoll. Datepicker wäre auch praktisch. Eventuell Genrekategorien und Orte zur Auswahl. 
 - Wichtig: Möglichst einfaches Daten- und Domänenmodell erstellen. 
 - Authentisieren müssen sich nur die Mitarbeiter der Firma, die die Kunden betreuen. Die Kunden selber müssen sich nie authentisieren. 
+- Testdaten: können wir prinzipiell online suchen aber müssen nicht zu viele sein, 3-4 Veranstaltungsorte und 20 Kunden reicht.  
 
 
 ## 23.10.19
