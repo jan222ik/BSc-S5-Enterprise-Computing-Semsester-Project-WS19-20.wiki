@@ -38,10 +38,13 @@ Creation of a shopping cart view:
     ```
 3. Create a new Presenter Class
    1. Implement the interface `ContentfulViewLifeCycle<? extends ViewModel>`
+   2. Add Logger to class.
    2. Optional: Implement the Interface `Initializable`
    3. If needed inject Style instance to access current style of application.
    ```java
        public class ShoppingCartPresenter implements ContentfulViewLifeCycle<ShoppingCartViewModel>, Initializable {
+   
+           private static final Logger logger = LogManager.getLogger(ShoppingCartPresenter.class);
    
            @FXML
            private Button performPaymentBTN;    //Declare Elements of View
