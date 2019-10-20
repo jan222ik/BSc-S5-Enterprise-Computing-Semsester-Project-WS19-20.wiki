@@ -5,7 +5,7 @@
 
 ## Tutorials
 * UI
-  * [JavaFx](https://github.com/jan222ik/Semester5---Project-Enterprise-Computing/wiki/JavaFX---View-Management-and-Navigation)
+  * [[JavaFx]|[./tutorials/TUT-JavaFX---View-Management-and-Navigation]]
 * Other
   * [Logging](https://github.com/jan222ik/Semester5---Project-Enterprise-Computing/wiki/Logging-%5BTUT%5D)
   * [SonarLint](https://github.com/jan222ik/Semester5---Project-Enterprise-Computing/wiki/SonarLint-%5BTUT%5D)

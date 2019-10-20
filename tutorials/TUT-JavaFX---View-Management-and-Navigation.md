@@ -7,7 +7,7 @@ In this project views can be of two types:
 ## Content View
 A content view offers callbacks on the state changes of the UI.
 To receive Callbacks the ContentView must be inside of a `MenuContentfulViewWrapper` instance.
-The Presenter of the ContentView specialisation must implement `ContentfulViewLifeCycle` to work.   
+The Presenter of the ContentView specialization must implement `ContentfulViewLifeCycle` to work.
 
 ## Extends ContentView<T extends ViewModel>
 To access the LC callbacks inside the view you may overwrite `ContentView`'s implementation.
