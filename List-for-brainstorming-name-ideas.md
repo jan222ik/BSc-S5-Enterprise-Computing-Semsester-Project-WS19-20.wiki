@@ -6,3 +6,7 @@ Name ideas for the application:
 * Eventflix
 * LiveTickets
 * GetMeToStage
+* Tickify
+* PimpMyNight
+* TicketToAdventure
+* LitTickets
